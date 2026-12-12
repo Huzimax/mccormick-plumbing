@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>McCormick Plumbing | Sample website</title>
+<meta name="description" content="Call us for repairs, replacements and new plumbing at your home or business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Zilla+Slab:wght@700&display=swap">
+<style>
+:root{--ink:#22282C;--accent:#A8231C;--on:#FFFFFF;--sky:#E3E9EC;--soil:#6A665F;--deep:#3A3835;--head:'Zilla Slab',Georgia,serif;--body:'Public Sans',Arial,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.sample{background:var(--ink);color:#fff;font-size:.875rem;padding:8px var(--pad);text-align:center}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.hero{background:var(--sky)}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;}
+header.wrap{padding-top:22px;padding-bottom:22px}
+.brand{font-family:var(--head);font-weight:700;font-size:1.25rem;line-height:1.15;text-decoration:none;max-width:17em}
+nav{display:flex;gap:26px;align-items:center}
+nav a{text-decoration:none;font-weight:600;white-space:nowrap}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-block;background:var(--accent);color:var(--on);font:700 1.125rem/1.2 var(--body);padding:16px 24px;border:0;border-radius:6px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{filter:brightness(.92)}
+nav .btn{font-size:1rem;padding:12px 18px;font-weight:700}
+nav .btn:hover{text-decoration:none}
+.intro{padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(20px,3vw,36px)}
+h1{font-size:clamp(2.3rem,5.6vw,4.25rem);max-width:15em;letter-spacing:-.015em}
+.intro p{font-size:1.2rem;max-width:36em;margin-top:18px}
+.act{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
+.act .alt{font-weight:600;text-underline-offset:4px}
+.scene{overflow:hidden;line-height:0}
+.scene svg{width:100%;height:auto;display:block}
+.scene text{font:600 19px var(--body)}
+.services{position:relative;margin-top:-2px;background:var(--deep);color:#fff;padding:clamp(48px,7vw,88px) 0}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+.rows{margin:34px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.rows div{border-top:1px solid rgba(255,255,255,.35);padding:22px 0 28px}
+.rows dt{font-family:var(--head);font-weight:700;font-size:1.375rem;line-height:1.2}
+.rows dd{margin:8px 0 0;max-width:34em}
+.help{padding:clamp(48px,7vw,88px) 0}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:32px 72px;align-items:start}
+.split>div>p{margin-top:16px;max-width:32em}
+.help ul,.help ol{margin:0;padding:0 0 0 1.3em;font-size:1.15rem}
+.help li{padding:0 0 18px 8px}
+.help li::marker{font-weight:700}
+.about{background:var(--sky);padding:clamp(48px,7vw,88px) 0}
+.towns{list-style:none;margin:0;padding:0;font-family:var(--head);font-weight:700;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35}
+.contact{padding:clamp(48px,7vw,88px) 0}
+.big{display:inline-block;font-family:var(--head);font-weight:700;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;margin-top:18px;text-decoration-thickness:3px;text-underline-offset:6px;white-space:nowrap}
+address{font-style:normal;margin-top:20px}
+form{display:grid;gap:18px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:400 1.0625rem/1.4 var(--body);color:var(--ink);padding:13px 14px;border:1.5px solid #7d868d;border-radius:6px;background:#fff;width:100%}
+textarea{min-height:110px;resize:vertical}
+form .btn{justify-self:start}
+#sent{font-weight:600;min-height:1.6em}
+footer{background:var(--ink);color:#fff;padding:32px 0;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.bar{display:none}
+@media(max-width:780px){
+ nav a:not(.btn){display:none}
+ header.wrap{padding-top:18px;padding-bottom:10px}
+ .scene .wide{display:none}
+ .brand{font-size:1.1rem}
+ .scene svg{width:800px;margin-left:calc(50vw - 390px)}
+ .rows,.split{grid-template-columns:1fr}
+ nav .btn{display:none}
+ .bar{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #cfd5d9;z-index:2}
+ .bar .btn{display:block;text-align:center}
+ footer{padding-bottom:110px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="sample">Sample website for McCormick Plumbing. Not a live site. Details to be confirmed by the owner.</div>
+<div class="hero" id="top">
+ <header class="wrap">
+  <a class="brand" href="#top">McCormick Plumbing</a>
+  <nav><a href="#services">Services</a><a href="#area">Service area</a><a href="#contact">Contact</a><a class="btn" href="tel:+19316070463">Call (931) 607-0463</a></nav>
+ </header>
+ <div class="wrap intro">
+  <h1>Plumbing from McMinnville to Crossville since 1948</h1>
+  <p>Call us for repairs, replacements and new plumbing at your home or business.</p>
+  <div class="act"><a class="btn" href="tel:+19316070463">Call (931) 607-0463</a><a class="alt" href="https://www.facebook.com/p/McCormick-Plumbing-61566336613152/">Message us on Facebook</a></div>
+ </div>
+ <div class="scene"><svg viewBox="0 0 1200 400" role="img" aria-label="Cutaway drawing of a house showing the water heater, sink, tub, toilet and drain pipes">
+<rect y="290" width="1200" height="110" fill="var(--soil)"/><path d="M0 372Q300 352 600 370T1200 364V400H0Z" fill="var(--deep)"/><rect y="286" width="1200" height="8" fill="#5f8a3c"/>
+<path d="M270 112 600 8 930 112Z" fill="var(--ink)"/><rect x="304" y="108" width="592" height="182" fill="#fff"/><rect x="304" y="108" width="592" height="182" fill="none" stroke="var(--ink)" stroke-width="8"/><path d="M448 112V290" stroke="var(--ink)" stroke-width="6"/><path d="M664 112V290" stroke="var(--ink)" stroke-width="6"/>
+<rect x="346" y="166" width="58" height="112" rx="10" fill="var(--accent)"/><rect x="362" y="236" width="26" height="18" rx="3" fill="#fff"/>
+<path d="M388 166V144H638V196" fill="none" stroke="#c8402f" stroke-width="7" stroke-linejoin="round"/><path d="M362 166V130H852V230" fill="none" stroke="#2f7fb8" stroke-width="7" stroke-linejoin="round"/>
+<rect x="478" y="214" width="164" height="10" fill="var(--ink)"/><rect x="486" y="224" width="148" height="62" fill="var(--sky)"/><path d="M560 224V286M572 250h10M540 250h-10" stroke="var(--ink)" stroke-width="3"/><path d="M638 196H604V206" fill="none" stroke="#7d868d" stroke-width="7"/>
+<path d="M692 232H800Q800 278 776 278H716Q692 278 692 232Z" fill="#fff" stroke="var(--ink)" stroke-width="5"/><path d="M704 232V206h16" fill="none" stroke="#7d868d" stroke-width="6"/>
+<rect x="846" y="204" width="28" height="38" rx="3" fill="#fff" stroke="var(--ink)" stroke-width="4"/><path d="M822 244H874Q872 266 856 268V286H838V268Q824 264 822 244Z" fill="#fff" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M604 224V330M746 280V330M847 286V330M560 330H1200" fill="none" stroke="#f3f3ef" stroke-width="13" stroke-linejoin="round"/>
+<text x="322" y="322" fill="#fff">Water heater</text><text class="wide" x="960" y="318" fill="#fff">Main drain</text>
+</svg>
+</div>
+</div>
+<main>
+<section class="services" id="services"><div class="wrap">
+ <h2>What we do</h2>
+ <dl class="rows"><div><dt>Leaks and repairs</dt><dd>Dripping faucets, running toilets and leaking pipes.</dd></div><div><dt>Water heaters</dt><dd>Repair when it makes sense, replacement when it doesn't.</dd></div><div><dt>Drains</dt><dd>Slow sinks, backed-up tubs and blocked lines.</dd></div><div><dt>New plumbing</dt><dd>Pipes and fixtures for additions, remodels and new homes.</dd></div></dl>
+</div></section>
+<section class="help"><div class="wrap split"><div><h2>Got a leak right now?</h2><p>Do these first, then call. They can save your floors.</p></div><ol><li>Turn off the main water valve. It's often near the meter or where the water line enters the house.</li><li>Open the lowest faucet in the house to drain the pipes.</li><li>If the tank may be running dry, switch off the water heater.</li><li>Stay away from water that's near outlets or appliances.</li></ol></div></section>
+<section class="about" id="area"><div class="wrap split">
+ <div><h2>Where we work</h2><p>We cover a wide stretch of Middle Tennessee. If your town isn't listed, call and ask.</p></div>
+ <ul class="towns"><li>McMinnville</li><li>Smithville</li><li>Sparta</li><li>Cookeville</li><li>Crossville</li><li>Lake Tansi</li><li>Fairfield Glade</li></ul>
+</div></section>
+<section class="contact" id="contact"><div class="wrap split">
+ <div><h2>Tell us what's wrong</h2><a class="big" href="tel:+19316070463">(931) 607-0463</a><address><a href='mailto:Mccormickplumb@gmail.com'>Mccormickplumb@gmail.com</a></address></div>
+ <form id="f">
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+  <label>What do you need?<select name="need"><option>Leaks and repairs</option><option>Water heaters</option><option>Drains</option><option>New plumbing</option><option>Something else</option></select></label>
+  <label>Anything we should know?<textarea name="note"></textarea></label>
+  <button class="btn">Request a call back</button>
+  <p id="sent" role="status"></p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>McCormick Plumbing</span><a href="https://www.facebook.com/p/McCormick-Plumbing-61566336613152/">Facebook</a><a href="tel:+19316070463">(931) 607-0463</a></div></footer>
+<div class="bar"><a class="btn" href="tel:+19316070463">Call (931) 607-0463</a></div>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('sent').textContent='This is a sample, so nothing was sent. On the finished site, this request would go to the owner.'});
+</script>
+</body>
+</html>
